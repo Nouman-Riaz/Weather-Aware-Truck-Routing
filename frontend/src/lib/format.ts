@@ -33,5 +33,3 @@ export function defaultDeparture(): string {
   return toLocalInputValue(date)
 }
 
-
-
