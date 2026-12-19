@@ -32,4 +32,3 @@ export function defaultDeparture(): string {
   date.setMinutes(Math.ceil(date.getMinutes() / 15) * 15, 0, 0)
   return toLocalInputValue(date)
 }
-
